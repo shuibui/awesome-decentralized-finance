@@ -279,6 +279,7 @@ Bringing traditional assets on-chain.
 
 ### For Developers
 - [ETHGlobal](https://ethglobal.com) - Hackathons and community
+- [RustChain](https://github.com/Scottcjn/RustChain) — Proof-of-Antiquity blockchain, vintage hardware earns higher rewards
 
 <a name="contributions" />
 
